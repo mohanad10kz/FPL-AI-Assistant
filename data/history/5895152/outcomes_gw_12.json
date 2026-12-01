@@ -1,0 +1,46 @@
+{
+  "gameweek": 12,
+  "evaluated_at": "2026-12-01T01:12:03.427876+00:00",
+  "transfer_evaluations": [
+    {
+      "out": "João Pedro",
+      "in": "N.Jackson",
+      "followed_by_user": false,
+      "points_gained_if_followed": 2
+    },
+    {
+      "out": "Tarkowski",
+      "in": "De Cuyper",
+      "followed_by_user": false,
+      "points_gained_if_followed": 2
+    }
+  ],
+  "captain_evaluation": {
+    "suggested": "Groß",
+    "actual_points": 2,
+    "best_possible_points": 9,
+    "gap": 7
+  },
+  "differential_evaluations": [
+    {
+      "name": "Barry",
+      "actual_points": 2
+    },
+    {
+      "name": "Roefs",
+      "actual_points": 1
+    },
+    {
+      "name": "McBurnie",
+      "actual_points": 12
+    },
+    {
+      "name": "E.Le Fée",
+      "actual_points": 1
+    },
+    {
+      "name": "Ayari",
+      "actual_points": 2
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "gameweek": 12,
+  "evaluated_at": "2026-12-01T01:12:04.858735+00:00",
+  "transfer_evaluations": [],
+  "captain_evaluation": {
+    "suggested": "Van Hecke",
+    "actual_points": 7,
+    "best_possible_points": 10,
+    "gap": 3
+  },
+  "differential_evaluations": [
+    {
+      "name": "Barry",
+      "actual_points": 2
+    },
+    {
+      "name": "Roefs",
+      "actual_points": 1
+    },
+    {
+      "name": "E.Le Fée",
+      "actual_points": 1
+    },
+    {
+      "name": "McBurnie",
+      "actual_points": 12
+    },
+    {
+      "name": "Ayari",
+      "actual_points": 2
+    }
+  ]
+}
