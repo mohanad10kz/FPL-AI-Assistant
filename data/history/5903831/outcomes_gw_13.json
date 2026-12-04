@@ -1,0 +1,33 @@
+{
+  "gameweek": 13,
+  "evaluated_at": "2026-12-04T20:22:45.807950+00:00",
+  "transfer_evaluations": [],
+  "captain_evaluation": {
+    "suggested": "Groß",
+    "actual_points": 3,
+    "best_possible_points": 15,
+    "gap": 12
+  },
+  "differential_evaluations": [
+    {
+      "name": "Barry",
+      "actual_points": 5
+    },
+    {
+      "name": "Roefs",
+      "actual_points": 2
+    },
+    {
+      "name": "Ajer",
+      "actual_points": 2
+    },
+    {
+      "name": "Okafor",
+      "actual_points": 2
+    },
+    {
+      "name": "Mykolenko",
+      "actual_points": 1
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "gameweek": 14,
+  "forced_transfers": [],
+  "still_pending": [],
+  "flagged_players": [
+    {
+      "name": "Raya",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Barnes",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Manzambi",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Calafiori",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    }
+  ],
+  "captain": "Wirtz",
+  "vice_captain": "Haaland",
+  "chip_suggestion": {
+    "chip": "Triple Captain",
+    "recommended": true,
+    "reason": "الكابتن Wirtz بفورم 11.0 ونقاط متوقعة 11.0 — ثلاثية الكابتن مجدية"
+  },
+  "transfers_cost": 0,
+  "bank_after": 1.3,
+  "free_transfers_remaining": 1,
+  "differential_suggestions": [
+    {
+      "id": 336,
+      "name": "Okafor",
+      "position": "MID",
+      "price": 5.8,
+      "ownership": 2.7,
+      "form": 6.2,
+      "next_fixtures_difficulty": "سهلة",
+      "reason": "فورم ممتاز (6.2) + مباريات قادمة سهلة جداً + امتلاك منخفض جداً (2.7%)"
+    },
+    {
+      "id": 87,
+      "name": "Ajer",
+      "position": "DEF",
+      "price": 4.6,
+      "ownership": 4.7,
+      "form": 6.0,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (6.0) + جدول مباريات واعد + امتلاك منخفض جداً (4.7%)"
+    },
+    {
+      "id": 529,
+      "name": "Roefs",
+      "position": "GK",
+      "price": 4.8,
+      "ownership": 2.2,
+      "form": 5.8,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (5.8) + جدول مباريات واعد + امتلاك منخفض جداً (2.2%)"
+    },
+    {
+      "id": 332,
+      "name": "Justin",
+      "position": "DEF",
+      "price": 4.6,
+      "ownership": 3.2,
+      "form": 4.8,
+      "next_fixtures_difficulty": "سهلة",
+      "reason": "فورم تصاعدي (4.8) + مباريات قادمة سهلة جداً + امتلاك منخفض جداً (3.2%)"
+    },
+    {
+      "id": 86,
+      "name": "Lewis-Potter",
+      "position": "MID",
+      "price": 5.5,
+      "ownership": 2.3,
+      "form": 5.5,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (5.5) + جدول مباريات واعد + امتلاك منخفض جداً (2.3%)"
+    }
+  ]
+}
