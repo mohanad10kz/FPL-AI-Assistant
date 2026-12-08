@@ -1,0 +1,33 @@
+{
+  "gameweek": 14,
+  "evaluated_at": "2026-12-08T01:22:47.709292+00:00",
+  "transfer_evaluations": [],
+  "captain_evaluation": {
+    "suggested": "Wirtz",
+    "actual_points": 2,
+    "best_possible_points": 9,
+    "gap": 7
+  },
+  "differential_evaluations": [
+    {
+      "name": "Okafor",
+      "actual_points": 1
+    },
+    {
+      "name": "Ajer",
+      "actual_points": 2
+    },
+    {
+      "name": "Roefs",
+      "actual_points": 9
+    },
+    {
+      "name": "Justin",
+      "actual_points": 1
+    },
+    {
+      "name": "Lewis-Potter",
+      "actual_points": 2
+    }
+  ]
+}
