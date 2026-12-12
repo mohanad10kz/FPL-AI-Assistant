@@ -1,5 +1,5 @@
 {
-  "last_updated_gw": 14,
+  "last_updated_gw": 15,
   "pending_candidates": [
     {
       "player_out_id": 229,
@@ -131,7 +131,7 @@
         "clean_sheets_per_90": 0.38,
         "defensive_contribution_per_90": 9.87
       },
-      "injury_status": "suspended",
+      "injury_status": "fit",
       "consensus_count": 0,
       "total_top_n": 10,
       "reason": "suspended — Suspended until 13 Dec",
@@ -272,9 +272,9 @@
       },
       "player_in_id": 115,
       "player_in_name": "De Cuyper",
-      "priority_score": 10.0,
+      "priority_score": 4.0,
       "flagged_at_gw": 14,
-      "reviewed_count": 0
+      "reviewed_count": 1
     },
     {
       "player_out_id": 173,
@@ -542,7 +542,7 @@
       "player_in_name": "Diop",
       "priority_score": 4.0,
       "flagged_at_gw": 11,
-      "reviewed_count": 3
+      "reviewed_count": 4
     },
     {
       "player_out_id": 330,
@@ -810,7 +810,7 @@
       "player_in_name": "Konsa",
       "priority_score": 2.0,
       "flagged_at_gw": 13,
-      "reviewed_count": 1
+      "reviewed_count": 2
     }
   ]
 }
