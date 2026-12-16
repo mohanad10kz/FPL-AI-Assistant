@@ -1,0 +1,40 @@
+{
+  "gameweek": 15,
+  "evaluated_at": "2026-12-16T05:36:43.763158+00:00",
+  "transfer_evaluations": [
+    {
+      "out": "João Pedro",
+      "in": "Evanilson",
+      "followed_by_user": false,
+      "points_gained_if_followed": 2
+    }
+  ],
+  "captain_evaluation": {
+    "suggested": "Haaland",
+    "actual_points": 6,
+    "best_possible_points": 11,
+    "gap": 5
+  },
+  "differential_evaluations": [
+    {
+      "name": "Ajer",
+      "actual_points": 0
+    },
+    {
+      "name": "Lewis-Potter",
+      "actual_points": 9
+    },
+    {
+      "name": "Roefs",
+      "actual_points": 1
+    },
+    {
+      "name": "O'Nien",
+      "actual_points": 8
+    },
+    {
+      "name": "Kayode",
+      "actual_points": 6
+    }
+  ]
+}
