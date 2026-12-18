@@ -1,5 +1,5 @@
 {
-  "last_updated_gw": 15,
+  "last_updated_gw": 16,
   "pending_candidates": [
     {
       "player_out_id": 229,
@@ -274,7 +274,7 @@
       "player_in_name": "De Cuyper",
       "priority_score": 4.0,
       "flagged_at_gw": 14,
-      "reviewed_count": 1
+      "reviewed_count": 2
     },
     {
       "player_out_id": 173,
@@ -542,7 +542,7 @@
       "player_in_name": "Diop",
       "priority_score": 4.0,
       "flagged_at_gw": 11,
-      "reviewed_count": 4
+      "reviewed_count": 5
     },
     {
       "player_out_id": 330,
@@ -810,7 +810,7 @@
       "player_in_name": "Konsa",
       "priority_score": 2.0,
       "flagged_at_gw": 13,
-      "reviewed_count": 2
+      "reviewed_count": 3
     }
   ]
 }

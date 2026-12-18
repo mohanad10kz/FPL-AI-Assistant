@@ -1,0 +1,81 @@
+{
+  "gameweek": 16,
+  "forced_transfers": [],
+  "still_pending": [],
+  "flagged_players": [
+    {
+      "name": "Calafiori",
+      "reason": "غائب عن إجماع أفضل 10 (1/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Manzambi",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Isak",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    }
+  ],
+  "captain": "Haaland",
+  "vice_captain": "Wirtz",
+  "chip_suggestion": {
+    "chip": null,
+    "recommended": false,
+    "reason": "لا توجد شروط مناسبة لاقتراح رقاقة بهذه الجولة"
+  },
+  "transfers_cost": 0,
+  "bank_after": 0.6,
+  "free_transfers_remaining": 1,
+  "differential_suggestions": [
+    {
+      "id": 86,
+      "name": "Lewis-Potter",
+      "position": "MID",
+      "price": 5.6,
+      "ownership": 3.6,
+      "form": 6.4,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (6.4) + جدول مباريات واعد + امتلاك منخفض جداً (3.6%)"
+    },
+    {
+      "id": 183,
+      "name": "Rudoni",
+      "position": "MID",
+      "price": 5.1,
+      "ownership": 4.5,
+      "form": 6.4,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (6.4) + جدول مباريات واعد + امتلاك منخفض جداً (4.5%)"
+    },
+    {
+      "id": 539,
+      "name": "O'Nien",
+      "position": "DEF",
+      "price": 3.9,
+      "ownership": 2.9,
+      "form": 5.6,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (5.6) + جدول مباريات واعد + امتلاك منخفض جداً (2.9%)"
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "price": 5.0,
+      "ownership": 4.5,
+      "form": 4.4,
+      "next_fixtures_difficulty": "سهلة",
+      "reason": "فورم تصاعدي (4.4) + مباريات قادمة سهلة جداً + امتلاك منخفض جداً (4.5%)"
+    },
+    {
+      "id": 534,
+      "name": "Hume",
+      "position": "DEF",
+      "price": 4.1,
+      "ownership": 2.1,
+      "form": 5.4,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (5.4) + جدول مباريات واعد + امتلاك منخفض جداً (2.1%)"
+    }
+  ]
+}

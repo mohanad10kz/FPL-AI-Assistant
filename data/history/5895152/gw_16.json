@@ -1,0 +1,125 @@
+{
+  "gameweek": 16,
+  "forced_transfers": [
+    {
+      "out": "João Pedro",
+      "in": "N.Jackson",
+      "reason": "غائب عن إجماع أفضل 10 (0 فقط) + حالة: doubtful",
+      "cost_in_points": 0
+    }
+  ],
+  "still_pending": [
+    {
+      "out": "Tarkowski",
+      "reason": "suspended — Suspended until 13 Dec"
+    },
+    {
+      "out": "Thomas",
+      "reason": "غائب عن إجماع أفضل 10 (0 فقط) + حالة: doubtful"
+    },
+    {
+      "out": "Bogle",
+      "reason": "suspended — Suspended until 5 Dec"
+    }
+  ],
+  "flagged_players": [
+    {
+      "name": "Gvardiol",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Calafiori",
+      "reason": "غائب عن إجماع أفضل 10 (1/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Bogle",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Thomas",
+      "reason": "غائب عن إجماع أفضل 10 (1/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Cherki",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Manzambi",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Kostoulas",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Dewsbury-Hall",
+      "reason": "غائب عن إجماع أفضل 10 (1/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Tarkowski",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    }
+  ],
+  "captain": "Haaland",
+  "vice_captain": "Groß",
+  "chip_suggestion": {
+    "chip": "Free Hit",
+    "recommended": false,
+    "reason": "Free Hit متاح لكن قراره يُترك لك — يُستخدم أمثلياً بالجولات المضاعفة/الملغاة"
+  },
+  "transfers_cost": 0,
+  "bank_after": 0.0,
+  "free_transfers_remaining": 0,
+  "differential_suggestions": [
+    {
+      "id": 86,
+      "name": "Lewis-Potter",
+      "position": "MID",
+      "price": 5.6,
+      "ownership": 3.6,
+      "form": 6.4,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (6.4) + جدول مباريات واعد + امتلاك منخفض جداً (3.6%)"
+    },
+    {
+      "id": 183,
+      "name": "Rudoni",
+      "position": "MID",
+      "price": 5.1,
+      "ownership": 4.5,
+      "form": 6.4,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (6.4) + جدول مباريات واعد + امتلاك منخفض جداً (4.5%)"
+    },
+    {
+      "id": 539,
+      "name": "O'Nien",
+      "position": "DEF",
+      "price": 3.9,
+      "ownership": 2.9,
+      "form": 5.6,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (5.6) + جدول مباريات واعد + امتلاك منخفض جداً (2.9%)"
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "price": 5.0,
+      "ownership": 4.5,
+      "form": 4.4,
+      "next_fixtures_difficulty": "سهلة",
+      "reason": "فورم تصاعدي (4.4) + مباريات قادمة سهلة جداً + امتلاك منخفض جداً (4.5%)"
+    },
+    {
+      "id": 534,
+      "name": "Hume",
+      "position": "DEF",
+      "price": 4.1,
+      "ownership": 2.1,
+      "form": 5.4,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (5.4) + جدول مباريات واعد + امتلاك منخفض جداً (2.1%)"
+    }
+  ]
+}
