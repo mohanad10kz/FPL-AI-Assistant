@@ -1,0 +1,33 @@
+{
+  "gameweek": 16,
+  "evaluated_at": "2026-12-22T18:49:18.407568+00:00",
+  "transfer_evaluations": [],
+  "captain_evaluation": {
+    "suggested": "Haaland",
+    "actual_points": 13,
+    "best_possible_points": 18,
+    "gap": 5
+  },
+  "differential_evaluations": [
+    {
+      "name": "Lewis-Potter",
+      "actual_points": 2
+    },
+    {
+      "name": "Rudoni",
+      "actual_points": 2
+    },
+    {
+      "name": "O'Nien",
+      "actual_points": 1
+    },
+    {
+      "name": "Gomez",
+      "actual_points": 16
+    },
+    {
+      "name": "Hume",
+      "actual_points": 8
+    }
+  ]
+}

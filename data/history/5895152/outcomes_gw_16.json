@@ -1,0 +1,40 @@
+{
+  "gameweek": 16,
+  "evaluated_at": "2026-12-22T18:49:17.357232+00:00",
+  "transfer_evaluations": [
+    {
+      "out": "João Pedro",
+      "in": "N.Jackson",
+      "followed_by_user": false,
+      "points_gained_if_followed": 1
+    }
+  ],
+  "captain_evaluation": {
+    "suggested": "Haaland",
+    "actual_points": 13,
+    "best_possible_points": 13,
+    "gap": 0
+  },
+  "differential_evaluations": [
+    {
+      "name": "Lewis-Potter",
+      "actual_points": 2
+    },
+    {
+      "name": "Rudoni",
+      "actual_points": 2
+    },
+    {
+      "name": "O'Nien",
+      "actual_points": 1
+    },
+    {
+      "name": "Gomez",
+      "actual_points": 16
+    },
+    {
+      "name": "Hume",
+      "actual_points": 8
+    }
+  ]
+}
