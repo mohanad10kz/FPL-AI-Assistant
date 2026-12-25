@@ -1,0 +1,93 @@
+{
+  "gameweek": 17,
+  "forced_transfers": [],
+  "still_pending": [],
+  "flagged_players": [
+    {
+      "name": "Manzambi",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Barnes",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Evanilson",
+      "reason": "غائب عن إجماع أفضل 10 (1/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Isak",
+      "reason": "غائب عن إجماع أفضل 10 (1/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Raya",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Calafiori",
+      "reason": "غائب عن إجماع أفضل 10 (1/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    }
+  ],
+  "captain": "Haaland",
+  "vice_captain": "Barnes",
+  "chip_suggestion": {
+    "chip": "Triple Captain",
+    "recommended": true,
+    "reason": "الكابتن Haaland بفورم 8.4 ونقاط متوقعة 8.4 — ثلاثية الكابتن مجدية"
+  },
+  "transfers_cost": 0,
+  "bank_after": 1.0,
+  "free_transfers_remaining": 1,
+  "differential_suggestions": [
+    {
+      "id": 52,
+      "name": "Alysson",
+      "position": "MID",
+      "price": 5.1,
+      "ownership": 4.2,
+      "form": 8.4,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (8.4) + جدول مباريات واعد + امتلاك منخفض جداً (4.2%)"
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "price": 5.1,
+      "ownership": 6.4,
+      "form": 7.0,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (7.0) + جدول مباريات واعد + امتلاك تفاضلي (6.4%)"
+    },
+    {
+      "id": 445,
+      "name": "Thiaw",
+      "position": "DEF",
+      "price": 4.9,
+      "ownership": 2.1,
+      "form": 5.0,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (5.0) + جدول مباريات واعد + امتلاك منخفض جداً (2.1%)"
+    },
+    {
+      "id": 57,
+      "name": "Petrović",
+      "position": "GK",
+      "price": 4.5,
+      "ownership": 3.8,
+      "form": 2.6,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم تصاعدي (2.6) + جدول مباريات واعد + امتلاك منخفض جداً (3.8%)"
+    },
+    {
+      "id": 138,
+      "name": "Kostoulas",
+      "position": "FWD",
+      "price": 5.4,
+      "ownership": 5.2,
+      "form": 2.6,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم تصاعدي (2.6) + جدول مباريات واعد + امتلاك منخفض جداً (5.2%)"
+    }
+  ]
+}

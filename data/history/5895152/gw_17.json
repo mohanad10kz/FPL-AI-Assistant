@@ -1,0 +1,129 @@
+{
+  "gameweek": 17,
+  "forced_transfers": [
+    {
+      "out": "Tarkowski",
+      "in": "De Cuyper",
+      "reason": "suspended — Suspended until 13 Dec",
+      "cost_in_points": 0
+    }
+  ],
+  "still_pending": [
+    {
+      "out": "Thomas",
+      "reason": "غائب عن إجماع أفضل 10 (0 فقط) + حالة: doubtful"
+    },
+    {
+      "out": "Bogle",
+      "reason": "suspended — Suspended until 5 Dec"
+    }
+  ],
+  "flagged_players": [
+    {
+      "name": "Raya",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Gvardiol",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Bogle",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Thomas",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Manzambi",
+      "reason": "غائب عن إجماع أفضل 10 (2/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Cherki",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Kostoulas",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "João Pedro",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Calafiori",
+      "reason": "غائب عن إجماع أفضل 10 (1/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Dewsbury-Hall",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    },
+    {
+      "name": "Tarkowski",
+      "reason": "غائب عن إجماع أفضل 10 (0/10) لكن لا توجد شكوك إصابة رسمية — للمراجعة اليدوية فقط"
+    }
+  ],
+  "captain": "Haaland",
+  "vice_captain": "Groß",
+  "chip_suggestion": {
+    "chip": "Triple Captain",
+    "recommended": true,
+    "reason": "الكابتن Haaland بفورم 8.4 ونقاط متوقعة 8.4 — ثلاثية الكابتن مجدية"
+  },
+  "transfers_cost": 0,
+  "bank_after": 0.0,
+  "free_transfers_remaining": 0,
+  "differential_suggestions": [
+    {
+      "id": 52,
+      "name": "Alysson",
+      "position": "MID",
+      "price": 5.1,
+      "ownership": 4.2,
+      "form": 8.4,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (8.4) + جدول مباريات واعد + امتلاك منخفض جداً (4.2%)"
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "price": 5.1,
+      "ownership": 6.4,
+      "form": 7.0,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (7.0) + جدول مباريات واعد + امتلاك تفاضلي (6.4%)"
+    },
+    {
+      "id": 445,
+      "name": "Thiaw",
+      "position": "DEF",
+      "price": 4.9,
+      "ownership": 2.1,
+      "form": 5.0,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم ممتاز (5.0) + جدول مباريات واعد + امتلاك منخفض جداً (2.1%)"
+    },
+    {
+      "id": 57,
+      "name": "Petrović",
+      "position": "GK",
+      "price": 4.5,
+      "ownership": 3.8,
+      "form": 2.6,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم تصاعدي (2.6) + جدول مباريات واعد + امتلاك منخفض جداً (3.8%)"
+    },
+    {
+      "id": 87,
+      "name": "Ajer",
+      "position": "DEF",
+      "price": 4.7,
+      "ownership": 7.0,
+      "form": 4.0,
+      "next_fixtures_difficulty": "متوسطة",
+      "reason": "فورم تصاعدي (4.0) + جدول مباريات واعد + امتلاك تفاضلي (7.0%)"
+    }
+  ]
+}
