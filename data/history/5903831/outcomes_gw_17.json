@@ -1,0 +1,33 @@
+{
+  "gameweek": 17,
+  "evaluated_at": "2026-12-28T22:00:35.519516+00:00",
+  "transfer_evaluations": [],
+  "captain_evaluation": {
+    "suggested": "Haaland",
+    "actual_points": 12,
+    "best_possible_points": 12,
+    "gap": 0
+  },
+  "differential_evaluations": [
+    {
+      "name": "Alysson",
+      "actual_points": 0
+    },
+    {
+      "name": "Gomez",
+      "actual_points": 2
+    },
+    {
+      "name": "Thiaw",
+      "actual_points": 1
+    },
+    {
+      "name": "Petrović",
+      "actual_points": 3
+    },
+    {
+      "name": "Kostoulas",
+      "actual_points": 11
+    }
+  ]
+}
