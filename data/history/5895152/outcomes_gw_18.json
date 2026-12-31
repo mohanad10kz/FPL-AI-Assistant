@@ -1,0 +1,40 @@
+{
+  "gameweek": 18,
+  "evaluated_at": "2026-12-31T19:33:32.579512+00:00",
+  "transfer_evaluations": [
+    {
+      "out": "Thomas",
+      "in": "Diop",
+      "followed_by_user": false,
+      "points_gained_if_followed": 2
+    }
+  ],
+  "captain_evaluation": {
+    "suggested": "Haaland",
+    "actual_points": 2,
+    "best_possible_points": 16,
+    "gap": 14
+  },
+  "differential_evaluations": [
+    {
+      "name": "Cash",
+      "actual_points": 0
+    },
+    {
+      "name": "Hume",
+      "actual_points": 1
+    },
+    {
+      "name": "O'Nien",
+      "actual_points": 0
+    },
+    {
+      "name": "McGinn",
+      "actual_points": 14
+    },
+    {
+      "name": "Rudoni",
+      "actual_points": 9
+    }
+  ]
+}
